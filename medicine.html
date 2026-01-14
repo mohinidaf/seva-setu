@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SevaSetu | Medicines</title>
+
+<style>
+
+:root {
+    --primary: #2d9a63;
+    --secondary: #27ae60;
+    --accent: #f39c12;
+    --dark: #2c3e50;
+    --light: #f4f7f6;
+}
+
+* { margin: 0;
+   padding: 0;
+    box-sizing: border-box; 
+ font-family: 'Segoe UI', sans-serif;
+ }
+
+ html, body {
+    overflow-x: hidden;
+  }
+  
+body { background: var(--light); color: var(--dark); line-height: 1.6; }
+
+
+.navbar {
+    display: flex;
+     justify-content: space-between; 
+     align-items: center;
+    padding: 1rem 5%; background: white; 
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky; top: 0; z-index: 1000;
+}
+.logo { font-size: 1.5rem; 
+    font-weight: bold; 
+    color: var(--primary); 
+}
+
+.logo span
+ { color: var(--dark); }
+
+.nav-links { list-style: none; 
+    display: flex; 
+    font-size: 25px;
+    gap: 2rem; }
+
+.nav-links a 
+{ text-decoration: none; 
+    color: var(--dark);
+     font-weight: 500;
+     }
+
+.profile-btn { 
+    color: var(--primary) !important; 
+    font-weight: bold; 
+}
+/* PRODUCTS */
+#products {
+  padding: 40px 6%;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+.product-card {
+  background: white;
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.06);
+  display: flex;
+  flex-direction: column;
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  border: 2px solid var(--primary);
+}
+
+.product-image {
+  width: 100%;
+  height: 140px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.product-info h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.product-info p {
+  font-size: 13px;
+  color: #666;
+  flex-grow: 1;
+}
+
+.add-to-cart {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.add-to-cart:hover {
+  background: #248a57;
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+    <div class="logo">SEVA<span>SETU</span></div>
+    <ul class="nav-links">
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./medicine.html">Medicines</a></li>
+        <li><a href="./doctors.html">Doctors</a></li>
+        <li><a href="./profile.html">Profile<script>
+            // your script goes here
+        </script>
+        
+        <style>
+            /* your styles go here */
+        </style>
+        
+        <!-- markup (zero or more items) goes here --></a></li>
+        <li><a href="./cart.html" class="Cart-btn"><i class="fas fa-user-circle"></i> Cart</a></li>
+    </ul>
+</nav>
+
+
+<!-- YOUR PRODUCTS SECTION (UNCHANGED CONTENT) -->
+<section id="products">
+<h1 style="text-align:center; color:#2d9a63; margin-bottom: 20px;">Our Products</h1>
+
+<div class="product-grid">
+
+<!-- 🔽 YOUR 20 PRODUCT CARDS (kept exactly same) -->
+<!-- I kept your structure unchanged, only styling applies -->
+
+<!-- Example first two shown, rest continue same -->
+<div class="product-card">
+  <img class="product-image" src="./allegra.png" />
+  <div class="product-info">
+    <h3>Paracetamol</h3>
+    <p>Paracetamol is used for pain relief and fever.</p>
+  </div>
+  <button class="add-to-cart" onclick="addToCart('Paracetamol')">Add to Cart</button>
+</div>
+
+<div class="product-card">
+  <img class="product-image" src="taxim.webp" />
+  <div class="product-info">
+    <h3>Taxim-O 200</h3>
+    <p>Antibiotic used for bacterial infections.</p>
+  </div>
+  <button class="add-to-cart" onclick="addToCart('Taxim-O 200')">Add to Cart</button>
+</div>
+
+<div class="product-card">
+    <img class="product-image" src="./Vildagliptin.jpg" />
+    <div class="product-info">
+      <h3>Taxim-O 200</h3>
+      <p>Antibiotic used for bacterial infections.</p>
+    </div>
+    <button class="add-to-cart" onclick="addToCart('Taxim-O 200')">Add to Cart</button>
+  </div>
+  
+<div class="product-card">
+    <img class="product-image" src="./meftal.jpg" />
+    <div class="product-info">
+      <h3>Taxim-O 200</h3>
+      <p>Antibiotic used for bacterial infections.</p>
+    </div>
+    <button class="add-to-cart" onclick="addToCart('Taxim-O 200')">Add to Cart</button>
+  </div>
+  
+<div class="product-card">
+    <img class="product-image" src="./allegra.png" />
+    <div class="product-info">
+      <h3>Taxim-O 200</h3>
+      <p>Antibiotic used for bacterial infections.</p>
+    </div>
+    <button class="add-to-cart" onclick="addToCart('Taxim-O 200')">Add to Cart</button>
+  </div>
+  
+<div class="product-card">
+    <img class="product-image" src="./clavam.webp" />
+    <div class="product-info">
+      <h3>Taxim-O 200</h3>
+      <p>Antibiotic used for bacterial infections.</p>
+    </div>
+    <button class="add-to-cart" onclick="addToCart('Taxim-O 200')">Add to Cart</button>
+  </div>
+  
+<div class="product-card">
+    <img class="product-image" src="taxim.webp" />
+    <div class="product-info">
+      <h3>Taxim-O 200</h3>
+      <p>Antibiotic used for bacterial infections.</p>
+    </div>
+    <button class="add-to-cart" onclick="addToCart('Taxim-O 200')">Add to Cart</button>
+  </div>
+  
+<div class="product-card">
+    <img class="product-image" src="./levo.jpeg" />
+    <div class="product-info">
+      <h3>Taxim-O 200</h3>
+      <p>Antibiotic used for bacterial infections.</p>
+    </div>
+    <button class="add-to-cart" onclick="addToCart('Taxim-O 200')">Add to Cart</button>
+  </div>
+  
+<div class="product-card">
+    <img class="product-image" src="./levo.jpeg" />
+    <div class="product-info">
+      <h3>Taxim-O 200</h3>
+      <p>Antibiotic used for bacterial infections.</p>
+    </div>
+    <button class="add-to-cart" onclick="addToCart('Taxim-O 200')">Add to Cart</button>
+  </div>
+  
+<div class="product-card">
+    <img class="product-image" src="./allegra.png" />
+    <div class="product-info">
+      <h3>Taxim-O 200</h3>
+      <p>Antibiotic used for bacterial infections.</p>
+    </div>
+    <button class="add-to-cart" onclick="addToCart('Taxim-O 200')">Add to Cart</button>
+  </div>
+  
+<div class="product-card">
+    <img class="product-image" src="./Vildagliptin.jpg" />
+    <div class="product-info">
+      <h3>Taxim-O 200</h3>
+      <p>Antibiotic used for bacterial infections.</p>
+    </div>
+    <button class="add-to-cart" onclick="addToCart('Taxim-O 200')">Add to Cart</button>
+  </div>
+  
+<div class="product-card">
+    <img class="product-image" src="alpha.jpg" />
+    <div class="product-info">
+      <h3>Taxim-O 200</h3>
+      <p>Antibiotic used for bacterial infections.</p>
+    </div>
+    <button class="add-to-cart" onclick="addToCart('Taxim-O 200')">Add to Cart</button>
+  </div>
+  
+<div class="product-card">
+    <img class="product-image" src="./clavam.webp" />
+    <div class="product-info">
+      <h3>Taxim-O 200</h3>
+      <p>Antibiotic used for bacterial infections.</p>
+    </div>
+    <button class="add-to-cart" onclick="addToCart('Taxim-O 200')">Add to Cart</button>
+  </div>
+  
+<div class="product-card">
+    <img class="product-image" src="taxim.webp" />
+    <div class="product-info">
+      <h3>Taxim-O 200</h3>
+      <p>Antibiotic used for bacterial infections.</p>
+    </div>
+    <button class="add-to-cart" onclick="addToCart('Taxim-O 200')">Add to Cart</button>
+  </div>
+  
+<div class="product-card">
+    <img class="product-image" src="./meftal.jpg" />
+    <div class="product-info">
+      <h3>Taxim-O 200</h3>
+      <p>Antibiotic used for bacterial infections.</p>
+    </div>
+    <button class="add-to-cart" onclick="addToCart('Taxim-O 200')">Add to Cart</button>
+  </div>
+  
+<div class="product-card">
+    <img class="product-image" src="./Vildagliptin.jpg" />
+    <div class="product-info">
+      <h3>Taxim-O 200</h3>
+      <p>Antibiotic used for bacterial infections.</p>
+    </div>
+    <button class="add-to-cart" onclick="addToCart('Taxim-O 200')">Add to Cart</button>
+  </div>
+  
+<div class="product-card">
+    <img class="product-image" src="./clavam.webp" />
+    <div class="product-info">
+      <h3>Taxim-O 200</h3>
+      <p>Antibiotic used for bacterial infections.</p>
+    </div>
+    <button class="add-to-cart" onclick="addToCart('Taxim-O 200')">Add to Cart</button>
+  </div>
+  
+<div class="product-card">
+    <img class="product-image" src="./meftal.jpg" />
+    <div class="product-info">
+      <h3>Taxim-O 200</h3>
+      <p>Antibiotic used for bacterial infections.</p>
+    </div>
+    <button class="add-to-cart" onclick="addToCart('Taxim-O 200')">Add to Cart</button>
+  </div>
+  
+<div class="product-card">
+    <img class="product-image" src="./levo.jpeg" />
+    <div class="product-info">
+      <h3>Taxim-O 200</h3>
+      <p>Antibiotic used for bacterial infections.</p>
+    </div>
+    <button class="add-to-cart" onclick="addToCart('Taxim-O 200')">Add to Cart</button>
+  </div>
+  
+<div class="product-card">
+    <img class="product-image" src="./alpha.jpg" />
+    <div class="product-info">
+      <h3>Alpha-Bet 600</h3>
+      <p>Antibiotic used for bacterial infections.</p>
+    </div>
+    <button class="add-to-cart" onclick="addToCart('Taxim-O 200')">Add to Cart</button>
+  </div>
+
+<!-- 👉 Your remaining 18 cards will work same, no change needed -->
+
+</div>
+</section>
+<footer style="background:#ffffff; border-top:1px solid #e5e7eb; padding:40px 5% 15px; font-family:'Segoe UI', sans-serif;">
+
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:30px;">
+  
+      <!-- About -->
+      <div>
+        <h3 style="color:#2d9a63; margin-bottom:10px;">SevaSetu</h3>
+        <p style="font-size:14px; color:#555; line-height:1.6;">
+          SevaSetu is a rural healthcare access platform built to bridge the gap between
+          communities and essential medical services using technology.
+        </p>
+      </div>
+  
+      <!-- Mission -->
+      <div>
+        <h3 style="color:#2d9a63; margin-bottom:10px;">Our Mission</h3>
+        <p style="font-size:14px; color:#555; line-height:1.6;">
+          To make healthcare affordable, accessible, and reliable by connecting users
+          with doctors, pharmacies, and health workers digitally.
+        </p>
+        <p style="font-size:14px;"><strong>Motto:</strong> Bringing Healthcare to Every Home</p>
+      </div>
+  
+      <!-- Contact -->
+      <div>
+        <h3 style="color:#2d9a63; margin-bottom:10px;">Contact Us</h3>
+        <p style="font-size:14px; color:#555;">📍 Nagpur, Maharashtra, India</p>
+        <p style="font-size:14px; color:#555;">📞 +91 98765 43210</p>
+        <p style="font-size:14px; color:#555;">✉️ sevasetu.health@gmail.com</p>
+      </div>
+  
+      <!-- Quick Links -->
+      <div>
+        <h3 style="color:#2d9a63; margin-bottom:10px;">Quick Links</h3>
+        <a href="index.html" style="display:block; font-size:14px; color:#555; text-decoration:none; margin-bottom:6px;">Home</a>
+        <a href="medicines.html" style="display:block; font-size:14px; color:#555; text-decoration:none; margin-bottom:6px;">Medicines</a>
+        <a href="doctors.html" style="display:block; font-size:14px; color:#555; text-decoration:none; margin-bottom:6px;">Doctors</a>
+        <a href="login.html" style="display:block; font-size:14px; color:#555; text-decoration:none;">Login</a>
+      </div>
+  
+    </div>
+  
+    <div style="text-align:center; margin-top:30px; font-size:13px; color:#888; border-top:1px solid #eee; padding-top:10px;">
+      © 2026 SevaSetu | Built with ❤️ for Rural Healthcare Access
+    </div>
+  
+  </footer>
+  
+<script>
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+function addToCart(product) {
+  cart.push(product);
+  localStorage.setItem("cart", JSON.stringify(cart));
+  alert(product + " added to cart!");
+}
+</script>
+
+</body>
+</html>

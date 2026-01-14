@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SevaSetu | Cart</title>
+
+<style>
+
+:root {
+    --primary: #2d9a63;
+    --secondary: #27ae60;
+    --accent: #f39c12;
+    --dark: #2c3e50;
+    --light: #f4f7f6;
+}
+
+* { margin: 0;
+   padding: 0;
+    box-sizing: border-box; 
+ font-family: 'Segoe UI', sans-serif;
+ }
+
+ html, body {
+    overflow-x: hidden;
+  }
+  
+body { background: var(--light); color: var(--dark); line-height: 1.6; }
+
+
+.navbar {
+    display: flex;
+     justify-content: space-between; 
+     align-items: center;
+    padding: 1rem 5%; background: white; 
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky; top: 0; z-index: 1000;
+}
+.logo { font-size: 1.5rem; 
+    font-weight: bold; 
+    color: var(--primary); 
+}
+
+.logo span
+ { color: var(--dark); }
+
+.nav-links { list-style: none; 
+    display: flex; 
+    font-size: 25px;
+    gap: 2rem; }
+
+.nav-links a 
+{ text-decoration: none; 
+    color: var(--dark);
+     font-weight: 500;
+     }
+
+.profile-btn { 
+    color: var(--primary) !important; 
+    font-weight: bold; 
+}
+
+/* CART */
+.cart-container {
+  max-width: 800px;
+  background: white;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.cart-container h2 {
+  text-align: center;
+  color: var(--primary);
+  margin-bottom: 20px;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.cart-item button {
+  background: crimson;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.cart-actions {
+  margin-top: 25px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.cart-actions button {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.cart-actions button.clear {
+  background: #999;
+}
+</style>
+</head>
+<body>
+
+<<!-- NAVBAR -->
+<header class="navbar">
+    <div class="logo">SEVA<span>SETU</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="medicine.html">Medicines</a></li>
+      <li><a href="doctors.html">Doctors</a></li>
+      <li><a href="cart.html" class="profile-btn">Cart</a></li>
+    </ul>
+  </header>
+
+<!-- CART CONTENT -->
+<div class="cart-container">
+  <h2>Your Cart 🛒</h2>
+
+  <div id="cart-items"></div>
+
+  <div class="cart-actions">
+    <button class="clear" onclick="clearCart()">Clear Cart</button>
+    <button onclick="proceedPayment()">Proceed to Payment</button>
+  </div>
+</div>
+<footer style="background:#ffffff; border-top:1px solid #e5e7eb; padding:40px 5% 15px; font-family:'Segoe UI', sans-serif;">
+
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:30px;">
+  
+      <!-- About -->
+      <div>
+        <h3 style="color:#2d9a63; margin-bottom:10px;">SevaSetu</h3>
+        <p style="font-size:14px; color:#555; line-height:1.6;">
+          SevaSetu is a rural healthcare access platform built to bridge the gap between
+          communities and essential medical services using technology.
+        </p>
+      </div>
+  
+      <!-- Mission -->
+      <div>
+        <h3 style="color:#2d9a63; margin-bottom:10px;">Our Mission</h3>
+        <p style="font-size:14px; color:#555; line-height:1.6;">
+          To make healthcare affordable, accessible, and reliable by connecting users
+          with doctors, pharmacies, and health workers digitally.
+        </p>
+        <p style="font-size:14px;"><strong>Motto:</strong> Bringing Healthcare to Every Home</p>
+      </div>
+  
+      <!-- Contact -->
+      <div>
+        <h3 style="color:#2d9a63; margin-bottom:10px;">Contact Us</h3>
+        <p style="font-size:14px; color:#555;">📍 Nagpur, Maharashtra, India</p>
+        <p style="font-size:14px; color:#555;">📞 +91 98765 43210</p>
+        <p style="font-size:14px; color:#555;">✉️ sevasetu.health@gmail.com</p>
+      </div>
+  
+      <!-- Quick Links -->
+      <div>
+        <h3 style="color:#2d9a63; margin-bottom:10px;">Quick Links</h3>
+        <a href="index.html" style="display:block; font-size:14px; color:#555; text-decoration:none; margin-bottom:6px;">Home</a>
+        <a href="medicines.html" style="display:block; font-size:14px; color:#555; text-decoration:none; margin-bottom:6px;">Medicines</a>
+        <a href="doctors.html" style="display:block; font-size:14px; color:#555; text-decoration:none; margin-bottom:6px;">Doctors</a>
+        <a href="login.html" style="display:block; font-size:14px; color:#555; text-decoration:none;">Login</a>
+      </div>
+  
+    </div>
+  
+    <div style="text-align:center; margin-top:30px; font-size:13px; color:#888; border-top:1px solid #eee; padding-top:10px;">
+      © 2026 SevaSetu | Built with ❤️ for Rural Healthcare Access
+    </div>
+  
+  </footer>
+  
+<script>
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+const cartDiv = document.getElementById("cart-items");
+
+function renderCart() {
+  if (cart.length === 0) {
+    cartDiv.innerHTML = "<p>Your cart is empty.</p>";
+    return;
+  }
+
+  cartDiv.innerHTML = "";
+
+  cart.forEach((item, index) => {
+    const div = document.createElement("div");
+    div.className = "cart-item";
+    div.innerHTML = `
+      <span>${item}</span>
+      <button onclick="removeItem(${index})">Remove</button>
+    `;
+    cartDiv.appendChild(div);
+  });
+}
+
+function removeItem(index) {
+  cart.splice(index, 1);
+  localStorage.setItem("cart", JSON.stringify(cart));
+  renderCart();
+}
+
+function clearCart() {
+  localStorage.removeItem("cart");
+  cart = [];
+  renderCart();
+}
+
+function proceedPayment() {
+  alert("Redirecting to payment page (demo)");
+  // later you can use: window.location.href = "payment.html";
+}
+
+renderCart();
+</script>
+
+</body>
+</html>
